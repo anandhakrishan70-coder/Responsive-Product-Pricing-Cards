@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing Plans | AK Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+
+        <!-- Heading -->
+        <div class="heading">
+            <span class="tag">OUR PRICING</span>
+
+            <h1>Choose Your Perfect Plan</h1>
+
+            <p>
+                Simple pricing plans designed to help
+                your business grow.
+            </p>
+        </div>
+
+        <!-- Billing Toggle -->
+        <div class="billing">
+
+            <button
+                id="monthly"
+                class="active"
+                type="button"
+                aria-pressed="true">
+                Monthly
+            </button>
+
+            <button
+                id="yearly"
+                type="button"
+                aria-pressed="false">
+                Yearly
+            </button>
+
+            <span class="save-badge">Save 20%</span>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <article class="card">
+
+                <h2>Starter</h2>
+
+                <p>Perfect for beginners</p>
+
+                <h3 class="price"
+                    data-monthly="9"
+                    data-yearly="86">
+                    $9
+                </h3>
+
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ Basic Analytics</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ 5GB Storage</li>
+                    <li>✓ Community Access</li>
+                </ul>
+
+                <button class="plan-btn" type="button">
+                    Get Started
+                </button>
+
+            </article>
+
+
+            <!-- Professional Plan -->
+            <article class="card popular">
+
+                <div class="popular-tag">
+                    MOST POPULAR
+                </div>
+
+                <h2>Professional</h2>
+
+                <p>For growing businesses</p>
+
+                <h3 class="price"
+                    data-monthly="19"
+                    data-yearly="182">
+                    $19
+                </h3>
+
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ 50GB Storage</li>
+                    <li>✓ Team Collaboration</li>
+                </ul>
+
+                <button class="plan-btn" type="button">
+                    Get Started
+                </button>
+
+            </article>
+
+
+            <!-- Team Plan -->
+            <article class="card">
+
+                <div class="best-value">
+                    BEST VALUE
+                </div>
+
+                <h2>Team</h2>
+
+                <p>For large organizations</p>
+
+                <h3 class="price"
+                    data-monthly="39"
+                    data-yearly="374">
+                    $39
+                </h3>
+
+                <span class="unit">per month</span>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Custom Analytics</li>
+                    <li>✓ 24/7 Support</li>
+                    <li>✓ Unlimited Storage</li>
+                    <li>✓ Team Management</li>
+                </ul>
+
+                <button class="plan-btn" type="button">
+                    Get Started
+                </button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
